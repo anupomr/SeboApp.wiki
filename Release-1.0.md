@@ -1,0 +1,1 @@
+Our updated version of code for release 1.0 is in 'SoftProject2Application' folder
